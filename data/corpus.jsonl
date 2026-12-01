@@ -1,0 +1,24 @@
+{"id":"d01","text":"Para redefinir a senha da VPN, abra o portal de autoatendimento e escolha a opção Esqueci minha senha. O link de redefinição vale por 30 minutos."}
+{"id":"d02","text":"O reembolso de despesas de viagem deve ser solicitado em até 15 dias após o retorno, anexando as notas fiscais no sistema financeiro."}
+{"id":"d03","text":"Novos funcionários recebem notebook e acessos no primeiro dia. A equipe de TI configura o e-mail corporativo antes da chegada."}
+{"id":"d04","text":"O backup dos bancos de dados de produção roda todas as noites às 2h e é mantido por 35 dias em armazenamento separado."}
+{"id":"d05","text":"Incidentes críticos de segurança devem ser comunicados ao time de resposta em até uma hora pelo canal de plantão."}
+{"id":"d06","text":"As férias podem ser divididas em até três períodos, e nenhum deles pode ter menos de cinco dias corridos."}
+{"id":"d07","text":"Para solicitar acesso ao repositório de código, abra um chamado informando o nome do projeto e a aprovação do gestor."}
+{"id":"d08","text":"O ambiente de homologação é recriado toda sexta-feira a partir de uma cópia anonimizada dos dados de produção."}
+{"id":"d09","text":"O vale-refeição é creditado no quinto dia útil de cada mês, e o valor diário é definido pela convenção coletiva."}
+{"id":"d10","text":"Todo deploy em produção exige revisão de código por duas pessoas e execução completa da suíte de testes automatizados."}
+{"id":"d11","text":"Dispositivos pessoais não podem acessar a rede interna. Visitantes usam a rede de convidados, que expira em oito horas."}
+{"id":"d12","text":"A política de senhas exige no mínimo doze caracteres e troca a cada noventa dias para contas administrativas."}
+{"id":"d13","text":"Pedidos de compra de software acima de mil reais precisam de três cotações e aprovação da diretoria."}
+{"id":"d14","text":"O plantão de suporte funciona em escala semanal. Quem está de plantão recebe adicional e deve responder alertas em quinze minutos."}
+{"id":"d15","text":"Os logs de aplicação são enviados para a plataforma central de observabilidade e ficam disponíveis para consulta por noventa dias."}
+{"id":"d16","text":"A licença-paternidade é de vinte dias para quem participa do programa de empresa cidadã, contados a partir do nascimento."}
+{"id":"d17","text":"Para acionar o seguro de equipamentos em caso de roubo, registre um boletim de ocorrência e avise o time de TI em 24 horas."}
+{"id":"d18","text":"O treinamento anual de segurança da informação é obrigatório e o certificado deve ser enviado ao RH até o fim de março."}
+{"id":"d19","text":"Chaves de API nunca devem ser gravadas no código. Use o cofre de segredos e faça rotação a cada seis meses."}
+{"id":"d20","text":"O horário de trabalho híbrido prevê três dias no escritório por semana, definidos em acordo com a liderança da equipe."}
+{"id":"d21","text":"Contratos com fornecedores são renovados automaticamente, a menos que o cancelamento seja solicitado com sessenta dias de antecedência."}
+{"id":"d22","text":"Para pedir um monitor ou teclado extra, use o catálogo de equipamentos; a entrega leva até cinco dias úteis."}
+{"id":"d23","text":"Quedas de serviço são registradas em um relatório pós-incidente, escrito em até cinco dias, sem apontar culpados."}
+{"id":"d24","text":"O auxílio-creche reembolsa até mil e duzentos reais por mês para filhos de até cinco anos, mediante comprovante."}
